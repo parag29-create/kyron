@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kyron Voice Assistant</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="card">
+    <h1>Kyron Engine</h1>
+    <p>Low-Latency C++ Voice Core</p>
+ 
+    <div id="status" data-state="offline">Status: Offline</div>
+    <div class="meter" aria-hidden="true"><div id="level"></div></div>
+ 
+    <div class="controls">
+      <button id="startBtn">Start Talking</button>
+      <button id="stopBtn" disabled>Disconnect</button>
+    </div>
+ 
+    <pre id="log" aria-label="Connection log"></pre>
+  </div>
+ 
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

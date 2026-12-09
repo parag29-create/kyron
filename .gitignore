@@ -1,0 +1,7 @@
+build/
+out/
+.vs/
+.env
+models/
+*.bin
+run_log.txt

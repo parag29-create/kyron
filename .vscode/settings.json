@@ -1,0 +1,10 @@
+{
+  "cmake.configureOnOpen": false,
+  "files.exclude": {
+    "**/third_party/whisper.cpp": true
+  },
+  "search.exclude": {
+    "**/third_party": true,
+    "**/build": true
+  }
+}

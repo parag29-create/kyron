@@ -1,0 +1,19 @@
+{
+  "chrome":        { "target": "chrome.exe", "aliases": ["google chrome", "browser"] },
+  "edge":          { "target": "msedge.exe", "aliases": ["microsoft edge"] },
+  "notepad":       { "target": "notepad.exe" },
+  "calculator":    { "target": "calc.exe", "aliases": ["calc"] },
+  "paint":         { "target": "mspaint.exe" },
+  "file explorer": { "target": "explorer.exe", "aliases": ["explorer", "files"] },
+  "task manager":  { "target": "taskmgr.exe" },
+  "settings":      { "target": "ms-settings:" },
+  "vs code":       { "target": "code", "aliases": ["vscode", "visual studio code", "code"] },
+  "youtube":       { "target": "https://www.youtube.com" },
+  "google":        { "target": "https://www.google.com" },
+  "gmail":         { "target": "https://mail.google.com" },
+  "github":        { "target": "https://github.com" },
+  "claude":        { "target": "https://claude.ai" },
+  "whatsapp":      { "target": "https://web.whatsapp.com" },
+  "tradingview":   { "target": "https://www.tradingview.com", "aliases": ["trading view"] },
+  "zerodha kite":  { "target": "https://kite.zerodha.com", "aliases": ["kite", "zerodha"] }
+}
