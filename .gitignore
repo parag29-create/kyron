@@ -5,3 +5,5 @@ out/
 models/
 *.bin
 run_log.txt
+*log*.txt
+build_log
